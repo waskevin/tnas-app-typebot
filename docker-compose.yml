@@ -1,0 +1,6 @@
+services:
+  typebot:
+    image: elestio/typebot-builder:v3.15.2
+    restart: unless-stopped
+    environment:
+      TZ: Asia/Shanghai
