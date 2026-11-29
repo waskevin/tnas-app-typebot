@@ -1,12 +1,13 @@
 {
   "name": "Typebot",
   "source": "https://typebot.io",
-  "docker_image": "elestio/typebot-builder:v3.15.2",
-  "version": "v3.15.2",
+  "docker_image": "baptistearno/typebot-builder:v3.19.1",
+  "version": "v3.19.1",
   "repository": "https://github.com/waskevin/tnas-app-typebot",
   "architectures": [
     "linux/amd64",
     "linux/arm64"
   ],
+  "description": "Typebot is a self-hosted conversational form builder with separate Builder and Viewer web services backed by PostgreSQL and Redis.",
   "submission_status": "not_submitted"
 }
