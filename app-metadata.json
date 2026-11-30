@@ -8,6 +8,5 @@
     "linux/amd64",
     "linux/arm64"
   ],
-  "description": "Typebot is a self-hosted conversational form builder with separate Builder and Viewer web services backed by PostgreSQL and Redis.",
-  "submission_status": "submitted_pending_review"
+  "description": "Typebot is a self-hosted conversational form builder with separate Builder and Viewer web services backed by PostgreSQL and Redis."
 }
